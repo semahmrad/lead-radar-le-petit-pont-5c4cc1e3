@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://semahmrad.github.io/lead-radar-le-petit-pont-5c4cc1e3/sitemap.xml
